@@ -4,7 +4,7 @@ Date: 2/25/2026 Format: In-person meeting Attendees: Madalyn, Jack, AJ
 
 Topics Discussed:
 
-What we need to have completed by thursday/friday, setting up Django, building our database, and building a basic skeleton page. 
+What we need to have completed by thursday/friday, setting up Django, configuring authorization, building our database, and building a basic skeleton page. 
 
 Agreed skeleton pages we need to build: 
 
