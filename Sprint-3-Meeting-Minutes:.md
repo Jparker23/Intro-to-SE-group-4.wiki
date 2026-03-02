@@ -16,7 +16,7 @@ Madee will do:
 Jack will do: 
 - Seller page (consumer facing) 
 - seller page (seller inventory)
-- search
+- search results
 
 AJ will do: 
 - product
