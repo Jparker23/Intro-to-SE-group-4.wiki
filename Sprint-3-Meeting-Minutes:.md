@@ -39,5 +39,8 @@ Meeting 2:
 Date 3/2/2026 
 Format: virtual meeting 
 Attendees: Madalyn, AJ
-Madee will do: Cart, Checkout, Order creation
-AJ will do: Compare, Returns
+
+Madee will do: 
+- Cart, Checkout, Order creation
+AJ will do: 
+-Compare, Returns
