@@ -42,5 +42,6 @@ Attendees: Madalyn, AJ
 
 Madee will do: 
 - Cart, Checkout, Order creation
+
 AJ will do: 
 -Compare, Returns
