@@ -1,4 +1,4 @@
-Sprint 3 Meeting #1:
+**## Sprint 3 Meeting #1:**
 
 Date: 2/25/2026 
 Format: In-person meeting 
@@ -35,11 +35,13 @@ Amplify
 - Will be a Music store 
 
 
-Meeting 2: 
-Date 3/2/2026 
-Format: virtual meeting 
+**## Sprint 3 Meeting #2: **
+
+Date: 3/2/2026 
+Format: Virtual Meeting 
 Attendees: Madalyn, AJ
 
+Topics Discussed:
 
 Madee will do: 
 - Cart, Checkout, Order creation
@@ -49,8 +51,13 @@ AJ will do:
 -Compare, Returns
 
 
-Lab Meeting 3/3/2026:
-Attendees: Jack, AJ, Jack 
+**## Sprint 3 Meeting #3:** 
+
+Date: 3/3/2026
+Format: Lab Meeting 
+Attendees: Jack, AJ, Madalyn
+
+Topics Discussed:
 
 Madee will do: Buyer- must assign github tasks to yourself
 Jack will do: Seller - must assign github tasks to yourself
@@ -59,3 +66,30 @@ AJ will do: Admin- must assign github tasks to yourself
 MUST be done by 3/17/25: Account creation done, accounts must be approved or denied by admin, admin has list of approved or denied users but not pending users, login must be done, authorization is on every API call and every page, can make some "get" requests, but has to be signed in and type admin. Admin class has to be done fully, sellers should be able to edit (should require admin approval when seller tries to edit name, description, or picture) products (stock and price doesn't require admin approval), remove or hide products, and create new products. Order history does need to take a freeze of order items when the items are processed. Buyer: search for products, click product and bring up product page, then can be added to shopping cart, can see cart from anywhere: only logged in buyer cart can be seen. Can go to purchase screen with billing, shipping, subtotal, taxes, fees, and final price, with a confirm purchase button. Get started on order and transactions. 
 
 Only simple bug fixes by 24th, 24th-28th will just be paperwork. 
+
+
+## **Sprint 3 Meeting #4:**
+
+Date: 3/17/2026 
+Format: Lab Meeting
+Attendees: Madalyn, Jack
+
+Topics Discussed:
+
+Madee will: Complete orders and expanding the database to handle incoming orders.
+Jack will: Create a script to seed data into the database, use playwright to create test cases. 
+AJ will: Begin working on the return class and submit admin 
+
+
+MUST be done by 3/24/25: Order, refunds, compare is required. Item Update & Deletion Requirements: 1. No Redirect Actions: The system must NOT create a redirect when performing these updates: Enable/disable visibility (orbit_int) or Update stock quantity
+2. Redirect-Based Updates: For all other item edits: A new item record must be created, The original item must: Set to redirect_int and reference the new (updated) item. 3. Soft Deletes:  Items are not permanently deleted. Instead: Set deleted_at (datetime field). This marks the item as soft deleted but it is not permanently wiped from the DB. The tax rate can be 10%. New database tables must be added to handle orders, possibly a fee table on different items. (Jack also has this information in our discord chat under “lab-notes”)
+
+
+Orbit_int = controls visibility (no redirect behavior)
+
+
+redirect_int = points to updated item (default NULL)
+
+
+deleted_at = timestamp for soft deletion (default NULL)
+
