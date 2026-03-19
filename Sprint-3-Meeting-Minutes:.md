@@ -93,7 +93,7 @@ Jack will: Create a script to seed data into the database, use playwright to cre
 AJ will: Begin working on the return class and submit admin 
 
 
-MUST be done by 3/24/25: Order, refunds, compare is required. Item Update & Deletion Requirements: 1. No Redirect Actions: The system must NOT create a redirect when performing these updates: Enable/disable visibility (orbit_int) or Update stock quantity
+MUST be done by 3/24/25: Order, refunds, and compare are required. Item Update & Deletion Requirements: 1. No Redirect Actions: The system must NOT create a redirect when performing these updates: Enable/disable visibility (orbit_int) or Update stock quantity
 2. Redirect-Based Updates: For all other item edits: A new item record must be created, The original item must: Set to redirect_int and reference the new (updated) item. 3. Soft Deletes:  Items are not permanently deleted. Instead: Set deleted_at (datetime field). This marks the item as soft deleted but it is not permanently wiped from the DB. The tax rate can be 10%. New database tables must be added to handle orders, possibly a fee table on different items. URLS need to be fixed. (Jack also has this information in our discord chat under “lab-notes”)
 
 
