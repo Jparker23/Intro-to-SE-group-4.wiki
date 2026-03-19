@@ -1,4 +1,4 @@
-**## Sprint 3 Meeting #1:**
+**## **## Sprint 3 Meeting #1:****
 
 Date: 2/25/2026 
 Format: In-person meeting 
