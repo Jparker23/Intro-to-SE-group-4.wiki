@@ -1,4 +1,4 @@
-**## Sprint 3 Meeting #1:**
+**Sprint 3 Meeting #1:**
 
 Date: 2/25/2026 
 Format: In-person meeting 
@@ -35,7 +35,7 @@ Amplify
 - Will be a Music store 
 
 
-**## Sprint 3 Meeting #2: **
+**Sprint 3 Meeting #2: **
 
 Date: 3/2/2026 
 Format: Virtual Meeting 
@@ -51,7 +51,7 @@ AJ will do:
 -Compare, Returns
 
 
-**## Sprint 3 Meeting #3:** 
+**Sprint 3 Meeting #3:** 
 
 Date: 3/3/2026
 Format: Lab Meeting 
@@ -68,7 +68,7 @@ MUST be done by 3/17/25: Account creation done, accounts must be approved or den
 Only simple bug fixes by 24th, 24th-28th will just be paperwork. 
 
 
-## **Sprint 3 Meeting #4:**
+**Sprint 3 Meeting #4:**
 
 Date: 3/17/2026 
 Format: Lab Meeting
