@@ -105,3 +105,33 @@ redirect_int = points to updated item (default NULL)
 
 deleted_at = timestamp for soft deletion (default NULL)
 
+***
+
+
+## Sprint 3 Meeting #5:
+
+Date: 3/24/2026 
+Format: Lab meeting 
+Attendees: Madalyn, Jack
+
+Topics Discussed:
+
+Madee will do: 
+- The SRS 
+
+Jack will do: 
+- Seller: needs to get a form of payment from orders
+- The test plan document
+
+AJ will do: 
+- Admin and returns
+
+* One thing can be dropped (unfinished) and not be docked when being graded: Compare for buyers (already complete), returns for sellers, or payout for sellers. 
+* All base code needs to be done by Friday, the 27th, the  and paper work needs to be worked on until Tuesday, the 31st. 
+* By March 31st: local version needs to be done, testing document has to be done/near full completion, multiple tests need to be written per user story.
+* Assign your self issues in github and when you commit add that issue in the description. Go back to the issue and mark it as completed. This is a proper workflow documentation. Commit messages need to be descriptive.
+
+Software Test Plan- 2.2: 
+These types of testing need to be done:
+1. Unit Testing (pytest)- EVERYONE will create their own unit tests in pytest.
+3. System Testing (Jack has started this with playwright. They already have auth, buyer, and seller testing currently).
