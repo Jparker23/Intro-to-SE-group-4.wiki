@@ -135,3 +135,24 @@ Software Test Plan- 2.2:
 These types of testing need to be done:
 1. Unit Testing (pytest)- EVERYONE will create their own unit tests in pytest.
 3. System Testing (Jack has started this with playwright. They already have auth, buyer, and seller testing currently).
+
+
+## Sprint 3 Meeting #6:
+
+Date: 3/31/2026 
+Format: Lab meeting 
+Attendees: Madalyn, AJ 
+
+Topics Discussed:
+
+- Testing Demos will be done in class (make sure you test on a computer that is NOT your computer) this will be done on the last week of class. 
+
+Jack will do: 
+- If there are any bugs just place them on bug triage for sprint 3.
+
+
+* Sprint 3 due by Good Monday, 4/6/26. 
+* Once main is stable, don't try to add anything to it. 
+* Prepping for Sprint 4: Finish the web app, bonus requirements (4 in total): 2 are given to us (one will be a RSS feed), the other 2 can be petitioned by us (even if its already been done!)
+* Test plan document (security testing is required, CI testing has to be fully functional) and SRS will need to be redone. 
+* High level design document will need to be redone as well, grading will be HARSHER, half a page to one page per question MINIMUM! Cite meeting minutes or discussions that have been had. Talk about site owners, buyers, and sellers. 
