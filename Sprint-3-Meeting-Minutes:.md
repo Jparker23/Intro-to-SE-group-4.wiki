@@ -136,6 +136,7 @@ These types of testing need to be done:
 1. Unit Testing (pytest)- EVERYONE will create their own unit tests in pytest.
 3. System Testing (Jack has started this with playwright. They already have auth, buyer, and seller testing currently).
 
+***
 
 ## Sprint 3 Meeting #6:
 
