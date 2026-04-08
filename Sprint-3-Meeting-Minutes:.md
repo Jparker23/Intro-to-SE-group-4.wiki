@@ -141,7 +141,7 @@ These types of testing need to be done:
 
 Date: 3/31/2026 
 Format: Lab meeting 
-Attendees: Madalyn, AJ 
+Attendees: Madalyn
 
 Topics Discussed:
 
