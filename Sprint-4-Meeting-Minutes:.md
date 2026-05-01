@@ -15,7 +15,7 @@ Additional Requirements:
 - Next week in lab, there will be a explanation on how to demo in class.
 
 ***
-## Sprint 4 Meeting #1:
+## Sprint 4 Meeting #2:
 Date: 4/21/2026 Format: Lab meeting 
 Attendees: Jack
 
