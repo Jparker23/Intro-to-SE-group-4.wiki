@@ -152,7 +152,7 @@ Jack will do:
 - If there are any bugs just place them on bug triage for sprint 3.
 
 
-* Sprint 3 due by Good Monday, 4/6/26. 
+* Sprint 3 due by Monday, 4/6/26. 
 * Once main is stable, don't try to add anything to it. 
 * Prepping for Sprint 4: Finish the web app, bonus requirements (4 in total): 2 are given to us (one will be a RSS feed), the other 2 can be petitioned by us (even if its already been done!)
 * Test plan document (security testing is required, CI testing has to be fully functional) and SRS will need to be redone. 
