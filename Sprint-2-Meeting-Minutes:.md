@@ -1,4 +1,4 @@
-##Sprint 2 Meeting #1:
+## Sprint 2 Meeting #1:
 
 Date: 2/8/2026
 Format: Group Chat (Discord)
@@ -16,7 +16,7 @@ Task Assignments:
 - Remaining architectural responsibilities to be selected by AJ.
 
 ***
-##Sprint 2 Meeting #2:
+## Sprint 2 Meeting #2:
 
 Date: 2/10/26
 Format: Group Chat
@@ -32,7 +32,7 @@ Task Updates:
 - Adjusted responsibilities as needed.
 
 ***
-##Sprint 2 Meeting #3:
+## Sprint 2 Meeting #3:
 
 Date: 2/20/26
 Format: Group Chat
@@ -48,7 +48,7 @@ Task Updates:
 - Identified remaining deliverables.
 ***
 
-##Sprint 2 Meeting #4:
+## Sprint 2 Meeting #4:
 
 Date: 2/22/26
 Format: Group Chat
