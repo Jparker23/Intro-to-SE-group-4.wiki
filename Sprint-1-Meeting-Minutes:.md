@@ -1,7 +1,9 @@
-Meeting Minutes
-1-27-26
-Attendees - Jack, AJ, Maddie
-Duration: 1 hour
+## Sprint 1 Meeting #1:
+
+Date: 1/27/2026 
+Format: Group Meeting
+Attendees: Jack, AJ, Madee
+
 
 What was discussed:
 - Read through project description 
@@ -16,11 +18,14 @@ What was decided:
 What needs to be done:
 AJ - Look up what security stuff is needed
 Jack - Figure out how databases look
-Maddie - Get a list of features needed in the SRS
+Madee - Get a list of features needed in the SRS
+***
 
-1-29-26
-Attendees - Jack, AJ, Maddie
-Duration: 1.5 hours
+## Sprint 1 Meeting #2:
+
+Date: 1/29/2026 
+Format: Group Meeting
+Attendees: Jack, AJ, Madee
 
 What was discussed:
 - Everyone shared their research
@@ -36,12 +41,15 @@ What was decided:
 What needs to be done:
 AJ - Introduction and Overall Description sections
 Jack - Section 5
-Maddie - Section 4
+Madee - Section 4
 All - Section 3
 
-2-2-26
-Attendees - Jack, AJ, Maddie
-Duration: 1 hour
+***
+## Sprint 1 Meeting #3:
+
+Date: 2/2/2026 
+Format: Group Meeting
+Attendees: Jack, AJ, Madee
 
 What was discussed:
 - Read through everyone's sections
@@ -58,11 +66,14 @@ What was decided:
 What needs to be done:
 AJ - User stories 12-21 and recheck numbering
 Jack -  User stories 22-33 and make security section more detailed
-Maddie - User stories 1-11 and recheck sections for vagueness
+Madee - User stories 1-11 and recheck sections for vagueness
 
-2-5-26
-Attendees - Jack, AJ, Maddie
-Duration: 1 hour
+***
+## Sprint 1 Meeting #4:
+
+Date: 2/5/2026 
+Format: Group Meeting
+Attendees: Jack, AJ, Madee
 
 What was discussed:
 - Looked at user stories
